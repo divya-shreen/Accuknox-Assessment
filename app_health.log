@@ -1,0 +1,14 @@
+2025-09-27 13:36:48,105 - INFO - Starting application health check...
+2025-09-27 13:36:48,109 - INFO - Checking health of Example API (https://httpbin.org/status/200)
+2025-09-27 13:36:48,109 - INFO - Checking health of Example Website (https://httpbin.org/get)
+2025-09-27 13:36:49,960 - INFO - Example Website is healthy: 200 in 1850ms
+2025-09-27 13:36:49,976 - INFO - Example API is healthy: 200 in 1867ms
+2025-09-27 13:36:49,992 - INFO - Health report saved to health_report.json
+2025-09-27 13:36:49,994 - INFO - All applications are healthy
+2025-09-27 21:06:12,000 - INFO - Starting application health check...
+2025-09-27 21:06:12,144 - INFO - Checking health of Example API (https://httpbin.org/status/200)
+2025-09-27 21:06:12,144 - INFO - Checking health of Example Website (https://httpbin.org/get)
+2025-09-27 21:06:20,712 - WARNING - Example API is responding slowly: 8568ms
+2025-09-27 21:06:20,712 - WARNING - Example Website is responding slowly: 8568ms
+2025-09-27 21:06:21,465 - INFO - Health report saved to health_report.json
+2025-09-27 21:06:21,465 - WARNING - Found 2 application(s) with issues

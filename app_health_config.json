@@ -1,0 +1,35 @@
+{
+  "applications": [
+    {
+      "name": "Example API",
+      "url": "https://httpbin.org/status/200",
+      "expected_status_codes": [
+        200
+      ],
+      "timeout": 10,
+      "check_interval": 60
+    },
+    {
+      "name": "Example Website",
+      "url": "https://httpbin.org/get",
+      "expected_status_codes": [
+        200
+      ],
+      "timeout": 15,
+      "check_interval": 300
+    }
+  ],
+  "global_settings": {
+    "timeout": 10,
+    "max_retries": 3,
+    "retry_delay": 5,
+    "log_file": "app_health.log",
+    "report_file": "health_report.json",
+    "alert_on_failure": true,
+    "degraded_threshold_ms": 5000
+  },
+  "notifications": {
+    "webhook_url": "",
+    "email_alerts": false
+  }
+}

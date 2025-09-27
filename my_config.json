@@ -1,0 +1,20 @@
+{
+  "thresholds": {
+    "cpu_percent": 80.0,
+    "memory_percent": 85.0,
+    "disk_percent": 90.0,
+    "max_processes": 500
+  },
+  "monitoring": {
+    "interval_seconds": 60,
+    "log_file": "system_health.log",
+    "alert_cooldown_minutes": 5
+  },
+  "processes_to_monitor": [
+    "python",
+    "nginx",
+    "apache2",
+    "mysql",
+    "postgres"
+  ]
+}

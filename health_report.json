@@ -1,0 +1,33 @@
+{
+  "timestamp": "2025-09-27T21:06:21.265270",
+  "total_applications": 2,
+  "summary": {
+    "up": 0,
+    "down": 0,
+    "degraded": 2,
+    "health_percentage": 0.0
+  },
+  "performance": {
+    "average_response_time_ms": 8567.84,
+    "fastest_response_ms": 8567.83676147461,
+    "slowest_response_ms": 8567.83676147461
+  },
+  "details": [
+    {
+      "url": "https://httpbin.org/status/200",
+      "status": "degraded",
+      "status_code": 200,
+      "response_time": 8567.83676147461,
+      "error_message": null,
+      "timestamp": "2025-09-27T21:06:20.712083"
+    },
+    {
+      "url": "https://httpbin.org/get",
+      "status": "degraded",
+      "status_code": 200,
+      "response_time": 8567.83676147461,
+      "error_message": null,
+      "timestamp": "2025-09-27T21:06:20.712083"
+    }
+  ]
+}
